@@ -1,4 +1,8 @@
 [submodule "ci-as-code"]
 	path = ci-as-code
-	url = git@github.com:egovernments/CIOps.git
+	url = https://github.com/egovernments/CIOps.git
 	branch = master
+[submodule "helm-charts"]
+	url = https://github.com/egovernments/helm-charts.git
+[submodule "product-release-charts"]
+	url = https://github.com/egovernments/product-release-charts.git

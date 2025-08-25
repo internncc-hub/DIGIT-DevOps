@@ -1,0 +1,3 @@
+creation_rules:
+  - path_regex: environments/.*-secrets.yaml$
+    pgp: E2E82E6C8C710B26593DB26868B466C307131F68
